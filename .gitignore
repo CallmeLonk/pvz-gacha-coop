@@ -1,0 +1,9 @@
+orig.apk
+*.jks
+vh.pass
+apk/
+out/
+venv/
+__pycache__/
+tr*/asset.json
+tr*/lit.json

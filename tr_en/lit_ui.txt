@@ -1,0 +1,135 @@
+218|Cheater
+1108|A-Endless Cycle - Floor 
+1109|A-Endless: 
+1110|A-Level 
+1632|Debug: Off
+1633|Debug: On
+3356|SUPER Unbreakable
+8016|All blank
+8021|Unease FX: Off
+8022|Unease FX: On
+8023|No falling sun
+8026|Don't let the miners get away!!!\n(You get a glove in this level)
+8136|Cheater
+8142|x
+8143|x | Zombie speed x
+8145|Zombie Poké Ball
+8146|Fast zombies
+8147|Normal-speed zombies
+8148|Slightly fast zombies
+8152|Everything random!!
+8153|
+8154|As for its skill effect, well, it's absolutely awesome. What exactly is awesome about it I have no idea, but this is where the skill effect goes, and if it doesn't fit, shrinking the text a bit should do it
+8155|Off
+8157|Tap 
+8158|Adventure IF-A - Level 
+8160|Ice & Snow - Seed Rain
+8161|Ice & Snow - Level 
+8163|Starting sun
+8167|Lone Gunner
+8168|Lone Gunner 2
+8170|Clear Tray: Off
+8171|Clear Tray: On
+8172|Card slots -2
+8173|Card slots -3
+8174|Card slots -4
+8175|Normal card slots
+8180|Shoots peas at zombies. Damage depends on how many bags of cat food you've fed it~~\nCurrent pea damage: 
+8188|Whoa. You bought your twentieth bag of cat food!\nLooks like you got a magical card~
+8189|Whoa, gift boxes are falling from the sky~~\nTap one to open it!\nLet's see what's inside~
+8190|Why does the shop sell this? No idea.\nHow about buying it like crazy?
+8191|Shop-exclusive Zombie Poké Ball:\nOne drops from the sky when a level starts!\nUses must be purchased~~\nPurchased: 
+8192|Shop-exclusive Sky Gift Box:\nOne drops from the sky at the start of wave 3!\nUses must be purchased~~\nPurchased: 
+8193|Shop-exclusive Cherry Bomb:\nNo recharge, 0 sun!\nBut uses must be purchased~~\nPurchased: 
+8194|Shop-exclusive Sun Poké Ball:\nOne is planted automatically when a level starts!\nUses must be purchased~~\nPurchased: 
+8195|Hard
+8200|Unbreakable
+8213|Sky Gift Box
+8223|Save file not found!
+8224|Mendel Challenge
+8238|
+8244|On
+8245|Start with 0 sun
+8246|Start with 100 sun
+8247|Start with 25 sun
+8248|Start with 75 sun
+8251|Speed: 2X
+8253|Rainbow Carnival
+8256|Nimble Hands
+8257|Save up those coins!\nEach purchase gives you 10 extra coins when you win!\nExtra coins per win: 
+8258|Save up those coins!\nEach purchase makes all money you pick up worth +1!\nPurchased: 
+8259|Save up those coins!\nEach purchase makes money you pick up worth +1!\nPurchased: 
+8267|Catch the Miners!
+8269|Investment
+8270|Card Adventure - Level 
+8277|Small suns fall
+8299|File not found, nothing to delete: 
+8300|File deleted: 
+8301|File verified, contents not modified
+8304|Endless Cycle - Floor 
+8305|No Inferno limit
+8306|No planting limit
+8307|Endless: 
+8328|Max 20 plants
+8329|Max 25 plants
+8330|Max 30 plants
+8342|Cherry Bomb
+8344|x
+8345| more times to erase\nyour save and quit!!!!
+8346|Normal
+8347|Normal falling sun
+8353|No such plant
+8358| pts
+8359|Tap 
+8360|Speed Up
+8361|Inferno cards can't be picked
+8363|Cat Food
+8371|Shapeshift Party
+8374|Looks like there are no Poor cards left. You wasted 300 coins......
+8375|Looks like there are no Epic cards left. You wasted 20000 coins......
+8376|Looks like there are no Common cards left. You wasted 1000 coins......
+8377|Looks like there are no Rare cards left. You wasted 2000 coins......
+8382|Tattered Umbrella Leaf
+8384|Gift boxes normally won't show up in the card pool
+8385|Magical cat food that raises the Cat Pea's bullet damage!!!\nPurchased: 
+8386|Seed Rain VS\nRandom Gift Boxes
+8387|Seed Rain Random Gift Boxes
+8390|Level 
+8391|The description says it all, read the description
+8392|Easy
+8415|Endless Lawn - Level 
+8416|Endless Lawn: \n
+8417|Show HP: Off
+8418|Show HP: On
+8465|Money Investment
+8466|Permanently adds 25 starting sun.\nPurchased: 
+8467|Draws one random Poor card.\nIf there are none left to draw, nothing happens
+8468|Draws one random Epic card.\nIf there are none left to draw, nothing happens
+8469|Draws one random Common card.\nIf there are none left to draw, nothing happens
+8470|Draws one random Rare card.\nIf there are none left to draw, nothing happens
+8471|Gives you the Tattered Umbrella Leaf.
+8472|Purchased!
+8473|Purchased!!!!
+8478| waves | Zombie HP x
+8493|Whack a Zombie
+8494|Whack a Zombie 2
+8495|Whack a Zombie 3
+8496|Hammer Ball
+8498|Sun Poké Ball
+8501|Ltd.
+8502|Limited - Endless Cycle - Floor 
+8503|Random Poor Pack
+8504|Random Epic Pack
+8505|Random Common Pack
+8506|Random Plants
+8507|Random Plants vs Random Zombies
+8508|Random Rare Pack
+8510|Snow~
+8560|Tough Challenge 
+8561|Tough Challenge: 
+8564|Magic Magnet-shroom can erase bullets~~\nUse the glove to move the Magic Magnet-shroom and protect your plants\nGlove shortcut: W
+8565|Endless Night - Level 
+8566|Endless Night: \n
+8625| (not owned yet)
+8626|, fullscreen
+8627|, windowed

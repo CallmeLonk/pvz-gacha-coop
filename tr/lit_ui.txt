@@ -1,0 +1,135 @@
+218| Gian lận
+1108|A-Luân Hồi Vô Tận - Tầng 
+1109|A-Vô tận: 
+1110|A-Màn 
+1632|Debug: Tắt
+1633|Debug: Bật
+3356|SIÊU Bất Khả Xâm Phạm
+8016|Trống trơn
+8021|Hiệu ứng Bất An: Tắt
+8022|Hiệu ứng Bất An: Bật
+8023|Không rơi nắng
+8026|Đừng để thợ mỏ chạy thoát!!!\n(Màn này có găng tay nhé)
+8136|Gian lận
+8142|
+8143| | Tốc độ zombie x
+8145|Poké Ball Zombie
+8146|Zombie chạy nhanh
+8147|Zombie tốc độ thường
+8148|Zombie hơi nhanh
+8152|Ngẫu nhiên tất cả!!
+8153|
+8154|Nói về hiệu quả kỹ năng của nó thì phải nói là cực kỳ đỉnh, còn đỉnh ở chỗ nào thì tôi cũng chịu, dù sao chỗ này là để ghi hiệu quả kỹ năng, nếu không đủ chữ thì thu nhỏ chữ lại một chút chắc là được
+8155|Tắt
+8157|Bấm thêm 
+8158|Phiêu Lưu IF-A - Màn 
+8160|Băng Tuyết - Mưa Hạt Giống
+8161|Băng Tuyết - Màn 
+8163|Nắng khởi đầu
+8167|Đơn Thương Độc Mã
+8168|Đơn Thương Độc Mã 2
+8170|Khay không che: Tắt
+8171|Khay không che: Bật
+8172|Số ô thẻ -2
+8173|Số ô thẻ -3
+8174|Số ô thẻ -4
+8175|Số ô thẻ bình thường
+8180|Bắn đậu tấn công zombie, sát thương tùy vào số gói thức ăn mèo bạn đã cho ăn~~\nSát thương đậu hiện tại: 
+8188|Oa. Bạn đã mua gói thức ăn mèo thứ hai mươi!\nHình như bạn vừa nhận được một tấm thẻ thần kỳ~
+8189|Oa, trời đổ mưa hộp quà kìa~~\nBấm vào để mở hộp quà!\nMau xem bên trong có gì nào~
+8190|Vì sao cửa hàng lại bán thứ này? Không rõ.\nHay là cứ mua thật điên cuồng đi?
+8191|Poké Ball Zombie độc quyền của cửa hàng——\nĐầu trận sẽ có một quả rơi từ trên trời xuống!\nCần mua lượt sử dụng~~\nSố lượt đã mua: 
+8192|Hộp quà trời ban độc quyền của cửa hàng——\nĐầu vòng ba sẽ có một hộp rơi từ trên trời xuống!\nCần mua lượt sử dụng~~\nSố lượt đã mua: 
+8193|Bom Anh Đào độc quyền của cửa hàng——\nKhông hồi chiêu, 0 nắng!\nChỉ là phải mua lượt sử dụng~~\nSố lượt đã mua: 
+8194|Poké Ball Nắng độc quyền của cửa hàng——\nĐầu trận tự động trồng một quả!\nCần mua lượt sử dụng~~\nSố lượt đã mua: 
+8195|Khó
+8200|Bất Khả Xâm Phạm
+8213|Hộp Quà Trời Ban
+8223|Không tìm thấy file lưu!
+8224|Thử Thách Mendel
+8238|
+8244|Bật
+8245|Nắng ban đầu 0
+8246|Nắng ban đầu 100
+8247|Nắng ban đầu 25
+8248|Nắng ban đầu 75
+8251|Tốc độ 2X
+8253|Cuồng Hoan Cầu Vồng
+8256|Khéo Tay Hay Làm
+8257|Mau gửi tiền vàng của bạn vào đây!\nMỗi lần mua giúp bạn nhận thêm 10 vàng khi kết toán!\nSố vàng thưởng thêm khi thắng: 
+8258|Mau gửi tiền vàng của bạn vào đây!\nMỗi lần mua giúp mọi loại tiền bạn nhặt được tăng giá trị +1!\nSố lượt đã mua: 
+8259|Mau gửi tiền vàng của bạn vào đây!\nMỗi lần mua giúp tiền bạn nhặt được tăng giá trị +1!\nSố lượt đã mua: 
+8267|Bắt Lấy Thợ Mỏ!
+8269|Đầu Tư
+8270|Phiêu Lưu Rút Thẻ - Màn 
+8277|Rơi nắng nhỏ
+8299|File không tồn tại, không cần xóa: 
+8300|Đã xóa file: 
+8301|File hợp lệ, nội dung chưa bị chỉnh sửa
+8304|Luân Hồi Vô Tận - Tầng 
+8305|Không giới hạn Luyện Ngục
+8306|Không giới hạn trồng cây
+8307|Vô tận: 
+8328|Tối đa 20 cây
+8329|Tối đa 25 cây
+8330|Tối đa 30 cây
+8342|Bom Anh Đào
+8344| lần
+8345| lần để xóa\nfile lưu và thoát game!!!!
+8346|Thường
+8347|Nắng rơi bình thường
+8353|Không có cây này
+8358| điểm
+8359|Bấm 
+8360|Tăng tốc
+8361|Không thể chọn thẻ Luyện Ngục
+8363|Thức Ăn Mèo
+8371|Bữa Tiệc Biến Hình
+8374|Hình như hết thẻ Kém rồi, bạn phí mất 300 vàng......
+8375|Hình như hết thẻ Sử Thi rồi, bạn phí mất 20000 vàng......
+8376|Hình như hết thẻ Thường rồi, bạn phí mất 1000 vàng......
+8377|Hình như hết thẻ Hiếm rồi, bạn phí mất 2000 vàng......
+8382|Ô Lá Rách
+8384|Hộp quà thường sẽ không xuất hiện trong bộ thẻ
+8385|Thức ăn mèo thần kỳ, giúp tăng sát thương đạn của Đậu Mèo!!!\nSố lượt đã mua: 
+8386|Mưa Hạt Giống VS\nHộp Quà Ngẫu Nhiên
+8387|Mưa Hạt Giống - Hộp Quà Ngẫu Nhiên
+8390|Màn 
+8391|Giới thiệu ghi rất rõ rồi, xem giới thiệu đi
+8392|Dễ
+8415|Sân Cỏ Vô Tận - Vòng 
+8416|Sân Cỏ Vô Tận: \n
+8417|Hiện máu: Tắt
+8418|Hiện máu: Bật
+8465|Đầu Tư Tiền Tệ
+8466|Mua xong tăng vĩnh viễn 25 nắng khởi đầu.\nSố lượt đã mua: 
+8467|Mua xong rút ngẫu nhiên một thẻ Kém.\nNếu không còn thẻ Kém để rút thì sẽ không có gì xảy ra
+8468|Mua xong rút ngẫu nhiên một thẻ Sử Thi.\nNếu không còn thẻ Sử Thi để rút thì sẽ không có gì xảy ra
+8469|Mua xong rút ngẫu nhiên một thẻ Thường.\nNếu không còn thẻ Thường để rút thì sẽ không có gì xảy ra
+8470|Mua xong rút ngẫu nhiên một thẻ Hiếm.\nNếu không còn thẻ Hiếm để rút thì sẽ không có gì xảy ra
+8471|Mua xong nhận được Ô Lá Rách.
+8472|Mua thành công!
+8473|Mua thành công!!!!
+8478| | Máu zombie x
+8493|Đập Zombie
+8494|Đập Zombie 2
+8495|Đập Zombie 3
+8496|Vũ Hội Búa
+8498|Poké Ball Nắng
+8501|GH.
+8502|Giới Hạn - Luân Hồi Vô Tận - Tầng 
+8503|Gói Thẻ Kém Ngẫu Nhiên
+8504|Gói Thẻ Sử Thi Ngẫu Nhiên
+8505|Gói Thẻ Thường Ngẫu Nhiên
+8506|Cây Ngẫu Nhiên
+8507|Cây ngẫu nhiên vs Zombie ngẫu nhiên
+8508|Gói Thẻ Hiếm Ngẫu Nhiên
+8510|Tuyết~
+8560|Thử Thách Khó 
+8561|Thử Thách Khó: 
+8564|Nấm Nam Châm Ma Thuật có thể xóa đạn~~\nHãy dùng găng tay di chuyển nấm để bảo vệ cây của bạn\nPhím tắt găng tay là W
+8565|Đêm Tối Vô Tận - Vòng 
+8566|Đêm Tối Vô Tận: \n
+8625| (Chưa có)
+8626|, toàn màn hình
+8627|, cửa sổ
